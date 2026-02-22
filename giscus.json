@@ -1,0 +1,9 @@
+{
+  "origins": [
+    "https://wael.nasreddine.com"
+  ],
+  "originsRegex": [
+    "https://[0-9a-z]+.wael-blog.pages.dev",
+    "http://localhost:[0-9]+"
+  ]
+}
