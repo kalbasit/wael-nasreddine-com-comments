@@ -1,9 +1,11 @@
 {
   "origins": [
-    "https://wael.nasreddine.com"
+    "https://wael.nasreddine.com",
+    "https://risala.pages.dev"
   ],
   "originsRegex": [
-    "https://[0-9a-z]+.wael-blog.pages.dev",
+    "https://[0-9a-z-]+.wael-blog.pages.dev",
+    "https://([0-9a-z-]+\\.)?risala\\.pages\\.dev",
     "http://localhost:[0-9]+"
   ]
 }
